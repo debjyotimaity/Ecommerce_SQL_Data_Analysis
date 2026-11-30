@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_price,stock_status
+1,Wireless Mouse,Electronics,599,In Stock
+2,Bluetooth Headphones,Electronics,1499,In Stock
+3,USB-C Hub,Electronics,1899,In Stock
+4,Smart Watch,Electronics,3499,In Stock
+5,Laptop Stand,Accessories,899,In Stock
+6,Mechanical Keyboard,Electronics,2799,In Stock
+7,Water Bottle,Home & Kitchen,399,Low Stock
+8,Desk Lamp,Home & Kitchen,799,Low Stock
+9,Notebook Set,Stationery,249,Low Stock
+10,Backpack,Accessories,1299,In Stock
+11,Running Shoes,Fashion,2299,Low Stock
+12,Cotton T-Shirt,Fashion,599,In Stock
+13,Coffee Maker,Home & Kitchen,2499,In Stock
+14,Power Bank,Electronics,1199,Low Stock
+15,Phone Case,Accessories,299,In Stock
+16,Yoga Mat,Sports,999,Low Stock
+17,Badminton Racket,Sports,1599,In Stock
+18,Novel - Fiction,Books,399,Low Stock
+19,SQL Learning Guide,Books,549,In Stock
+20,Sunglasses,Fashion,899,Low Stock
