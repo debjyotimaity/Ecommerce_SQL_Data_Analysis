@@ -6,9 +6,8 @@ This project focuses on analyzing e-commerce sales data using MySQL to understan
 The objective is to solve 10 real-world business questions using SQL and extract meaningful insights to support data-driven business decisions.
 
 ## 🛠️ Tools & Technologies
-- MySQL
 - MySQL Workbench
-- SQL
+- EXCEL
 
 ## 📂 Database Tables
 The project uses five relational tables:
@@ -92,6 +91,3 @@ Ecommerce-SQL-Data-Analysis/
 └── README.md
 ```
 
----
-
-⭐ If you find this project useful, feel free to explore the repository!
